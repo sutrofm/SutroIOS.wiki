@@ -1,1 +1,1 @@
-Visit the parent project, [sutrofm](https://github.com/sutrofm/sutrofm) to learn more.
+Visit the parent project, [sutro.fm](https://github.com/sutrofm/sutrofm) to learn more.
